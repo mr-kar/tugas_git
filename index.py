@@ -64,3 +64,13 @@ padi_lokasi4 = data_panen['lokasi4']['hasil_panen']['padi']
 kedelai_lokasi4 = data_panen['lokasi4']['hasil_panen']['kedelai']
 padi_lokasi5 = data_panen['lokasi5']['hasil_panen']['padi']
 kedelai_lokasi5 = data_panen['lokasi5']['hasil_panen']['kedelai']
+
+for i, data in data_panen.items():
+    padi = data['hasil_panen']['padi']
+    jagung = data['hasil_panen']['jagung']
+    lokasi = data['nama_lokasi']
+    if padi > 1300 or jagung > 800:
+        print(lokasi, " memerlukan perhatian khusus")
+    else:
+        print(lokasi, "dalam kondisi baik")
+    
