@@ -45,3 +45,6 @@ print("nomor 1")
 for i, data in data_panen.items():
     print(i, data)
     
+print("\nnomor 2")
+print("jumlah hasil panen jagung dari lokasi2 adalah")
+print(data_panen['lokasi2']['hasil_panen']['jagung'])
