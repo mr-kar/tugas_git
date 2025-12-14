@@ -74,3 +74,4 @@ for i, data in data_panen.items():
     else:
         print(lokasi, "dalam kondisi baik")
     
+print("Perubahan dari branch Baru")
