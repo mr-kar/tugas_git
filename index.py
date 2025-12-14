@@ -52,3 +52,15 @@ print(data_panen['lokasi2']['hasil_panen']['jagung'])
 print("\nnomor 3")
 print("nama lokasi dari lokasi3 adalah ")
 print(data_panen['lokasi3']['nama_lokasi'])
+
+print("\nnomor 4 dan 5")
+padi_lokasi1 = data_panen['lokasi1']['hasil_panen']['padi']
+kedelai_lokasi1 = data_panen['lokasi1']['hasil_panen']['kedelai']
+padi_lokasi2 = data_panen['lokasi2']['hasil_panen']['padi']
+kedelai_lokasi2 = data_panen['lokasi2']['hasil_panen']['kedelai']
+padi_lokasi3 = data_panen['lokasi3']['hasil_panen']['padi']
+kedelai_lokasi3 = data_panen['lokasi3']['hasil_panen']['kedelai']
+padi_lokasi4 = data_panen['lokasi4']['hasil_panen']['padi']
+kedelai_lokasi4 = data_panen['lokasi4']['hasil_panen']['kedelai']
+padi_lokasi5 = data_panen['lokasi5']['hasil_panen']['padi']
+kedelai_lokasi5 = data_panen['lokasi5']['hasil_panen']['kedelai']
